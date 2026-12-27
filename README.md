@@ -77,23 +77,3 @@ third-party dependencies.
 The project code is provided under the MIT License. Replace the copyright
 holder placeholder in `LICENSE` before publishing. Model and dependency terms
 are separate; see the model and dependency sources for their notices.
-
-## Publish this folder to GitHub
-
-First create an **empty public repository** on GitHub (do not initialize it
-with a README, license, or `.gitignore`). Then, from this project directory,
-review the files and run:
-
-```sh
-git init -b main
-git add .
-git status --short
-git commit -m "Initial project release"
-git remote add origin https://github.com/OWNER/REPOSITORY.git
-git push -u origin main
-```
-
-Replace `OWNER/REPOSITORY` with the GitHub account or organization and
-repository name. Check `git status --short` before committing: `.pio/`, local
-VS Code state, and screenshots are excluded; the model and generated model
-header are intentionally included.
